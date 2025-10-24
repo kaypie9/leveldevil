@@ -12,7 +12,7 @@ export default function LevelDevil() {
       }}
     >
       <iframe
-        src="/leveldevil/index.html"
+        src="public/leveldevil/index.html"
         style={{
           width: 800,
           height: 480,
